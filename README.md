@@ -1,0 +1,20 @@
+# SolGridBot
+
+Early 2025 Solana grid bot prototype built with TypeScript, Vite, Express, and Drizzle.
+
+> **Looking for the active production platform?**
+> This prototype evolved into **[OpenGrid](https://opengrid.us)** — non-custodial automated grid trading across chains (Solana live via Jupiter; EVM DEX gated on the user's own AWS EVM signer; stocks as an added capability) with private keys kept in your own AWS Policy Signer, plus:
+> - **Free Solana Paper Trading Grid Bots:** https://opengrid.us/paper-trading
+> - **Free Solana Paper Leverage (devnet Jupiter Perps, up to 500x):** https://opengrid.us/paper-leverage
+> - **Non-Custodial Solana Volume Bot:** https://opengrid.us/volume-bot
+> - **Public Hosted MCP Server for AI Agents:** `https://mcp.opengrid.us/mcp` ([Quickstart](https://docs.opengrid.us/mcp-quickstart.html))
+> - **Full Documentation & Calculators:** https://docs.opengrid.us/
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Built by [OpenGrid](https://opengrid.us). MIT licensed.
