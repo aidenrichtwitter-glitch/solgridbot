@@ -9,6 +9,8 @@ Early 2025 Solana grid bot prototype built with TypeScript, Vite, Express, and D
 > - **Non-Custodial Solana Volume Bot:** https://opengrid.us/volume-bot
 > - **Public Hosted MCP Server for AI Agents:** `https://mcp.opengrid.us/mcp` ([Quickstart](https://docs.opengrid.us/mcp-quickstart.html))
 > - **Full Documentation & Calculators:** https://docs.opengrid.us/
+> - **How a Solana Grid Bot Works:** https://docs.opengrid.us/articles/02-how-a-solana-grid-bot-works.html
+> - **Grid Spacing & Profit Calculator:** https://docs.opengrid.us/tools/grid-spacing-profit-calculator.html
 
 ## Development
 
