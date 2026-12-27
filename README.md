@@ -3,7 +3,7 @@
 Early 2025 Solana grid bot prototype built with TypeScript, Vite, Express, and Drizzle.
 
 > **Looking for the active production platform?**
-> This prototype evolved into **[OpenGrid](https://opengrid.us)** — non-custodial automated trading across virtually every chain and asset (multi-chain crypto and stocks), where users and AI agents can automate any trading strategy they can imagine — custom automated rules, grids, DCA, momentum, mean reversion, scalping, TWAP, volume, and AI-driven workflows — with private keys kept in your own wallet or your own AWS Policy Signer / Policy Vault, plus:
+> This prototype evolved into **[OpenGrid](https://opengrid.us)** — non-custodial automated trading across virtually every chain and asset (multi-chain crypto and stocks), where users and AI agents can automate any trading strategy they can imagine — custom automated rules, grids, DCA, momentum, mean reversion, scalping, TWAP, volume, and AI-driven workflows — with private keys kept in the AWS KMS Policy Signer (Policy Vault) deployed in your own cloud account (no browser or mobile wallet connection), plus:
 > - **Free Solana Paper Trading Grid Bots:** https://opengrid.us/paper-trading
 > - **Free Solana Paper Leverage (devnet Jupiter Perps, up to 500x):** https://opengrid.us/paper-leverage
 > - **Non-Custodial Solana Volume Bot:** https://opengrid.us/volume-bot
